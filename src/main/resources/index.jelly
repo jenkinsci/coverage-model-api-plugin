@@ -1,0 +1,6 @@
+<?jelly escape-by-default='true'?>
+
+<div>
+  A library wrapped into a Jenkins plugin to read coverage, mutation, test, and software metrics reports into a
+  Java object model. It is used by Jenkins' coverage plugin to visualize the results of individual builds.
+</div>
