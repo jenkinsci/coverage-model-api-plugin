@@ -7,9 +7,6 @@
 - name: feature
   color: 1d76db
   description: New features
-- name: breaking
-  description: Breaking Changes
-  color: e4b21d
 - name: tests
   description: Enhancement of tests
   color: 0e8a16
@@ -19,6 +16,9 @@
 - name: internal
   description: Internal changes without user or API impact
   color: e6e6e6
+- name: breaking
+  description: Breaking Changes
+  color: e4b21d
 - name: dependencies
   description: Update of dependencies
   color: e6e6e6
