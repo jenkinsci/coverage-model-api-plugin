@@ -40,7 +40,7 @@
   </scm>
 
   <properties>
-    <coverage-model.version>0.85.1</coverage-model.version>
+    <coverage-model.version>0.86.0</coverage-model.version>
     <hpi.bundledArtifacts>coverage-model</hpi.bundledArtifacts>
     <hpi.strictBundledArtifacts>true</hpi.strictBundledArtifacts>
 
