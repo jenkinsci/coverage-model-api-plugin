@@ -7,15 +7,15 @@
 - name: feature
   color: 1d76db
   description: New features
+- name: internal
+  description: Internal changes without user or API impact
+  color: e6e6e6
 - name: tests
   description: Enhancement of tests
   color: 0e8a16
 - name: documentation
   description: Enhancement of documentation
   color: bfafea
-- name: internal
-  description: Internal changes without user or API impact
-  color: e6e6e6
 - name: breaking
   description: Breaking Changes
   color: e4b21d
