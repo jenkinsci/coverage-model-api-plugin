@@ -46,6 +46,9 @@
 
     <revision>${coverage-model.version}</revision>
     <changelist>999999-SNAPSHOT</changelist>
+
+    <!-- Test Library Dependencies Versions -->
+    <xmlunit.version>2.14.0</xmlunit.version>
   </properties>
 
   <dependencies>
@@ -107,6 +110,23 @@
     <dependency>
       <groupId>io.jenkins.plugins</groupId>
       <artifactId>plugin-util-api</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>org.xmlunit</groupId>
+      <artifactId>xmlunit-assertj</artifactId>
+      <version>${xmlunit.version}</version>
+      <scope>test</scope>
+      <exclusions>
+        <exclusion>
+          <groupId>jakarta.xml.bind</groupId>
+          <artifactId>jakarta.xml.bind-api</artifactId>
+        </exclusion>
+        <exclusion>
+          <groupId>net.bytebuddy</groupId>
+          <artifactId>byte-buddy</artifactId>
+        </exclusion>
+      </exclusions>
     </dependency>
   </dependencies>
 
