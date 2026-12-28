@@ -5,7 +5,7 @@
   <parent>
     <groupId>org.jvnet.hudson.plugins</groupId>
     <artifactId>analysis-pom</artifactId>
-    <version>12.3462.vb_99e9fb_1fd6b_</version>
+    <version>12.3488.v9923feda_0053</version>
     <relativePath />
   </parent>
   <groupId>io.jenkins.plugins</groupId>
@@ -40,7 +40,7 @@
   </scm>
 
   <properties>
-    <coverage-model.version>0.91.0</coverage-model.version>
+    <coverage-model.version>0.92.0</coverage-model.version>
     <hpi.bundledArtifacts>coverage-model</hpi.bundledArtifacts>
     <hpi.strictBundledArtifacts>true</hpi.strictBundledArtifacts>
 
