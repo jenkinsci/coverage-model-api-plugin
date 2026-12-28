@@ -48,7 +48,7 @@
     <changelist>999999-SNAPSHOT</changelist>
 
     <!-- Test Library Dependencies Versions -->
-    <xmlunit.version>2.14.0</xmlunit.version>
+    <xmlunit.version>2.14.1</xmlunit.version>
   </properties>
 
   <dependencies>
