@@ -15,7 +15,7 @@ fi
 
 echo "Installing plugin in $JENKINS_HOME"
 
-rm -rf $JENKINS_HOME/plugins/coverage-model-api*
+rm -rf "$JENKINS_HOME/plugins/coverage-model-api" "$JENKINS_HOME/plugins/coverage-model-api".*
 cp -fv target/coverage-model-api.hpi $JENKINS_HOME/plugins/coverage-model-api.jpi
 
 CURRENT_UID="$(id -u):$(id -g)"
